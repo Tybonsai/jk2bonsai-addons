@@ -1,0 +1,14 @@
+list 1
+
+// The add-ons jk2bonsai offers under ADD-ONS, GET ADD-ONS. What each line is: README.md.
+
+addon "jk2bonsai-crossover-builder"
+{
+	title    "Crossover Builder"
+	version  "0.1.0"
+	content  1
+	about    "Builds extras for jk2bonsai, such as a character creator, new animations and a menu theme, on your PC from other games you own. The first build takes about two hours and 25 GB."
+	size     104
+	url      "https://github.com/Tybonsai/jk2bonsai-crossover-builder/releases/download/v0.1.0/jk2bonsai-crossover-builder-v0.1.0.zip"
+	sha256   "3b9d0361fa9a474b614255e930a801ab396988e38c96bff2bdba88eeefdab510"
+}
